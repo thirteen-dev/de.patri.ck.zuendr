@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:app="http://schemas.android.com/apk/res-auto">
+
+  <item
+    android:id="@+id/action_refresh"
+    android:icon="@drawable/ic_refresh"
+    android:title="@string/refresh"
+    app:showAsAction="always" />
+
+  <item
+    android:id="@+id/action_add"
+    android:icon="@drawable/ic_add"
+    android:title="@string/menu_add"
+    app:showAsAction="always">
+    <menu>
+      <item
+        android:id="@+id/add_lighter"
+        android:title="@string/add_lighter_menu" />
+      <item
+        android:id="@+id/add_collection"
+        android:title="@string/add_collection_menu" />
+    </menu>
+  </item>
+
+</menu>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<de.patri.ck.zuendr.SquareFrameLayout
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  android:layout_width="match_parent"
+  android:layout_height="wrap_content"
+  android:layout_margin="4dp"
+  android:background="@drawable/bg_slot_empty"
+  android:clickable="true"
+  android:focusable="true">
+
+    <ImageView
+        android:id="@+id/ivSlot"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_slot_photo"
+        android:clipToOutline="true"
+        android:importantForAccessibility="no"
+        android:scaleType="center" />
+
+    <TextView
+        android:id="@+id/tvPlus"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center"
+        android:text="–"
+        android:textColor="@color/primary"
+        android:textSize="30sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvSlotLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="@color/scrim_light"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="1"
+        android:padding="3dp"
+        android:textColor="#FFFFFF"
+        android:textSize="10sp" />
+		
+</de.patri.ck.zuendr.SquareFrameLayout>

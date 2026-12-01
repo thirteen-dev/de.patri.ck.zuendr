@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+  <string name="app_name">Zuendr</string>
+  <string name="hero_title" translatable="false">clipperdb</string>
+
+  <string name="fab_check">check</string>
+  <string name="menu_add">Hinzufügen</string>
+  <string name="add_lighter_menu">Neues Clipper</string>
+  <string name="add_collection_menu">Neue Collection</string>
+  <string name="refresh">Vom Server aktualisieren</string>
+  <string name="sync_running">Aktualisiere …</string>
+  <string name="sync_ok">%1$d Clipper in %2$d Sets geladen</string>
+  <string name="sync_error">Aktualisieren fehlgeschlagen (%1$s). Es werden die zuletzt geladenen Daten angezeigt.</string>
+
+  <string name="search_hint">Suchen …</string>
+
+  <string name="empty_collections">Noch keine Collections.\nTippe oben auf Aktualisieren, um sie vom Server zu laden.</string>
+  <string name="empty_search">Nichts gefunden.</string>
+
+  <string name="loose_sub">ohne Zuordnung</string>
+  <string name="unnamed">Ohne Namen</string>
+  <string name="set_size">%1$der-Set</string>
+
+  <plurals name="pieces">
+    <item quantity="one">%d Clipper</item>
+    <item quantity="other">%d Clipper</item>
+  </plurals>
+
+  <!-- Eintrag / Set ansehen -->
+  <string name="detail_title">Clipper</string>
+  <string name="coll_title">Collection</string>
+  <string name="content_title">Inhalt · %1$d von %2$d</string>
+  <string name="label_set">Set</string>
+  <string name="label_color">Farbe</string>
+  <string name="label_cap">Kappe</string>
+  <string name="label_own">Besitze ich</string>
+  <string name="label_redpin">RedPin</string>
+  <string name="label_date">Erfasst</string>
+  <string name="yes">Ja</string>
+  <string name="no">Nein</string>
+  <string name="not_owned">Nicht im Besitz</string>
+  <string name="pin_badge">RedPin</string>
+  <string name="cap_short">Kappe %s</string>
+  <string name="cap_silver">Silber</string>
+  <string name="cap_black">Schwarz</string>
+  <string name="cap_gold">Gold</string>
+
+  <!-- Foto (Aufnahme / Galerie) -->
+  <string name="photo_add">Foto hinzufügen</string>
+  <string name="photo_title">Foto</string>
+  <string name="photo_take">Foto aufnehmen</string>
+  <string name="photo_pick">Vom Gerät laden</string>
+  <string name="photo_remove">Foto entfernen</string>
+  <string name="photo_error">Das Foto konnte nicht verarbeitet werden.</string>
+  <string name="photo_cam_denied">Ohne Kamera-Zugriff kein Foto – lade eins vom Gerät.</string>
+
+  <!-- Clipper prüfen -->
+  <string name="check_title">Clipper prüfen</string>
+  <string name="check_start">Nimm ein Foto vom Clipper auf oder lade eins vom Gerät, dann vergleiche ich es mit deiner Sammlung.</string>
+  <string name="check_running">Vergleiche mit der Sammlung …</string>
+  <string name="check_loading">Lade Vergleichsbilder … %1$d von %2$d</string>
+  <string name="check_found">Wahrscheinlich schon in der Sammlung</string>
+  <string name="check_found_missing">Eingetragen, aber noch nicht im Besitz</string>
+  <string name="check_similar">Ähnliche Einträge gefunden – bitte prüfen</string>
+  <string name="check_not_found">Nicht in der Sammlung</string>
+  <string name="check_no_photos">Die Bilder der Einträge konnten nicht geladen werden. Prüfe die Verbindung und aktualisiere die Daten.</string>
+  <string name="check_note">Der Vergleich nutzt Farben und grobe Muster. Ähnliche Clipper können verwechselt, gleiche bei anderem Licht oder Winkel übersehen werden.</string>
+  <string name="check_score">%1$d %% ähnlich</string>
+  <string name="check_take">Foto aufnehmen</string>
+  <string name="check_pick">Vom Gerät laden</string>
+
+  <!-- Hinzufügen -->
+  <string name="add_lighter_title">Neues Clipper</string>
+  <string name="add_coll_title">Neue Collection</string>
+  <string name="hint_name_optional">Name (leer = automatisch)</string>
+  <string name="hint_coll_name">Name der Collection</string>
+  <string name="hint_set">Set</string>
+  <string name="no_set">Kein Set</string>
+  <string name="hint_color">Farbe</string>
+  <string name="hint_cap">Kappe</string>
+  <string name="hint_size">Anzahl Clipper im Set</string>
+  <string name="chip_4">4er</string>
+  <string name="chip_8">8er</string>
+  <string name="size_error">Bitte eine Zahl von 1 bis 99 eingeben.</string>
+  <string name="label_own_switch">Besitze ich</string>
+  <string name="label_pin_switch">RedPin vorhanden</string>
+  <string name="save">Speichern</string>
+  <string name="saving">Speichere …</string>
+  <string name="saved">Gespeichert</string>
+  <string name="need_name_or_photo">Bitte einen Namen angeben oder ein Foto hinzufügen.</string>
+  <string name="need_name">Bitte einen Namen angeben.</string>
+  <string name="add_error">Speichern fehlgeschlagen: %1$s</string>
+
+  <string-array name="caps">
+    <item>Keine Angabe</item>
+    <item>Silber</item>
+    <item>Schwarz</item>
+    <item>Gold</item>
+  </string-array>
+
+</resources>

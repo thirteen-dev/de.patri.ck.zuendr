@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Kachel fuer das 3er-Raster: Foto mit senkrechtem "Gasstand" rechts, darunter Name und Zaehler. -->
+<com.google.android.material.card.MaterialCardView
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:app="http://schemas.android.com/apk/res-auto"
+  android:layout_width="match_parent"
+  android:layout_height="wrap_content"
+  android:layout_margin="4dp"
+  android:clickable="true"
+  android:focusable="true"
+  app:cardBackgroundColor="@color/surface"
+  app:cardCornerRadius="0dp"
+  app:cardElevation="0dp"
+  app:strokeColor="@color/outline_soft"
+  app:strokeWidth="1dp">
+
+  <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <de.patri.ck.zuendr.SquareFrameLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="@drawable/bg_photo">
+
+      <ImageView
+        android:id="@+id/ivPhoto"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginEnd="6dp"
+        android:importantForAccessibility="no"
+        android:padding="6dp"
+        android:scaleType="center" />
+
+      <View
+        android:id="@+id/gauge"
+        android:layout_width="6dp"
+        android:layout_height="match_parent"
+        android:layout_gravity="end" />
+
+      <TextView
+        android:id="@+id/tvCountOf"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:paddingStart="6dp"
+        android:paddingTop="2dp"
+        android:paddingEnd="6dp"
+        android:paddingBottom="2dp"
+        android:textColor="@color/on_primary"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    </de.patri.ck.zuendr.SquareFrameLayout>
+
+    <TextView
+      android:id="@+id/tvTitle"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:ellipsize="end"
+      android:maxLines="1"
+      android:paddingStart="8dp"
+      android:paddingTop="6dp"
+      android:paddingEnd="8dp"
+      android:paddingBottom="8dp"
+      android:textColor="@color/text"
+      android:textSize="14sp"
+      android:textStyle="bold" />
+
+  </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,202 @@
+
+<LinearLayout
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:app="http://schemas.android.com/apk/res-auto"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent"
+  android:background="@color/bg"
+  android:orientation="vertical">
+
+  <com.google.android.material.appbar.MaterialToolbar
+    android:id="@+id/toolbar"
+    android:layout_width="match_parent"
+    android:layout_height="?attr/actionBarSize"
+    android:background="@color/bg"
+    app:navigationIcon="@drawable/ic_back"
+    app:titleTextColor="@color/text" />
+
+  <ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:padding="16dp">
+
+      <FrameLayout
+        android:id="@+id/photoCard"
+        android:layout_width="match_parent"
+        android:layout_height="210dp"
+        android:background="@drawable/bg_photo_big"
+        android:clickable="true"
+        android:clipToOutline="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackground">
+
+        <ImageView
+          android:id="@+id/ivPhoto"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:importantForAccessibility="no"
+          android:scaleType="center" />
+
+        <TextView
+          android:id="@+id/tvPhotoHint"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_gravity="bottom|center_horizontal"
+          android:layout_marginBottom="18dp"
+          android:text="@string/photo_add"
+          android:textColor="@color/primary"
+          android:textSize="15sp"
+          android:textStyle="bold" />
+
+      </FrameLayout>
+
+      <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/tilName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="@string/hint_name_optional">
+
+        <com.google.android.material.textfield.TextInputEditText
+          android:id="@+id/etName"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:inputType="textCapWords"
+          android:maxLines="1" />
+      </com.google.android.material.textfield.TextInputLayout>
+
+      <!-- ===== nur Clipper ===== -->
+      <LinearLayout
+        android:id="@+id/groupLighter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <com.google.android.material.textfield.TextInputLayout
+          android:id="@+id/tilSet"
+          style="@style/Widget.Zuendr.TextInputLayout.Dropdown"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="12dp"
+          android:hint="@string/hint_set">
+
+          <com.google.android.material.textfield.MaterialAutoCompleteTextView
+            android:id="@+id/etSet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="12dp"
+          android:hint="@string/hint_color">
+
+          <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etColor"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+          style="@style/Widget.Zuendr.TextInputLayout.Dropdown"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="12dp"
+          android:hint="@string/hint_cap">
+
+          <com.google.android.material.textfield.MaterialAutoCompleteTextView
+            android:id="@+id/etCap"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+          android:id="@+id/swPin"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:layout_marginTop="8dp"
+          android:text="@string/label_pin_switch"
+          android:textColor="@color/text"
+          android:textSize="16sp" />
+      </LinearLayout>
+
+      <!-- ===== nur Collection ===== -->
+      <LinearLayout
+        android:id="@+id/groupCollection"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:gravity="top"
+        android:orientation="horizontal">
+
+        <com.google.android.material.textfield.TextInputLayout
+          android:id="@+id/tilSize"
+          android:layout_width="0dp"
+          android:layout_height="wrap_content"
+          android:layout_weight="1"
+          android:hint="@string/hint_size">
+
+          <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/etSize"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:maxLength="2"
+            android:maxLines="1" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.chip.Chip
+          android:id="@+id/chip4"
+          style="@style/Widget.Material3.Chip.Assist"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginStart="12dp"
+          android:layout_marginTop="8dp"
+          android:text="@string/chip_4"
+          app:shapeAppearance="@style/ShapeAppearance.Zuendr.Square" />
+
+        <com.google.android.material.chip.Chip
+          android:id="@+id/chip8"
+          style="@style/Widget.Material3.Chip.Assist"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:layout_marginStart="6dp"
+          android:layout_marginTop="8dp"
+          android:text="@string/chip_8"
+          app:shapeAppearance="@style/ShapeAppearance.Zuendr.Square" />
+      </LinearLayout>
+
+      <com.google.android.material.materialswitch.MaterialSwitch
+        android:id="@+id/swOwn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:checked="true"
+        android:text="@string/label_own_switch"
+        android:textColor="@color/text"
+        android:textSize="16sp" />
+
+      <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSave"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="24dp"
+        android:text="@string/save"
+        app:shapeAppearance="@style/ShapeAppearance.Zuendr.Square" />
+
+    </LinearLayout>
+
+  </ScrollView>
+
+</LinearLayout>
